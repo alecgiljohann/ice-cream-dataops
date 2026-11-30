@@ -1,0 +1,4 @@
+- dbName: ice-cream-factory-db
+  externalId: ds_icapi
+  tableName: Ice Cream Factory Source Data
+  description: This table contains the source data for the Ice Cream Factory use case, including information about ice cream flavors, production batches, and sales data. It serves as the primary dataset for analysis and reporting within the Ice Cream API module.

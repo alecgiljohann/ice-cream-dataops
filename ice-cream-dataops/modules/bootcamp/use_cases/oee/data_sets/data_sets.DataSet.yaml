@@ -1,0 +1,4 @@
+- dbName: Overall Equipment Effectiveness Use Case
+  externalId: ds_uc_oee
+  tableName: Overall Equipment Effectiveness Use Case
+  description: This dataset contains the source data for the Overall Equipment Effectiveness (OEE) use case, including information about equipment performance, availability, and quality metrics. It serves as the primary dataset for analysis and reporting within the OEE module. 
