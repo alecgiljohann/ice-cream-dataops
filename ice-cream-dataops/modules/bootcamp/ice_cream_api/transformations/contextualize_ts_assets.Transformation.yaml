@@ -1,3 +1,7 @@
+externalId: contextualize_ts_assets
+name: contextualize_ts_assets
+ignoreNullFields: true
+
 destination:
   dataModel:
     space: cdf_cdm
